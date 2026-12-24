@@ -43,13 +43,13 @@
 
     <!-- 概览 -->
     <section class="hero" id="overview" data-page>
-      <div class="crumb"><span>工作间 / 概览</span><span class="mono">2026.12 · 第 1 版</span></div>
+      <div class="crumb"><span>工作间 / 概览</span><span class="mono">最新更新：2026.12.24</span></div>
       <h1 class="h1"><mark class="hl">雷小go的工作间</mark></h1>
       <div class="stickers">
-        <span class="sticker s-yellow">网页应用</span>
+        <span class="sticker s-yellow">简历排版</span>
         <span class="sticker s-mint">Obsidian 插件</span>
-        <span class="sticker s-blue">纯前端</span>
-        <span class="sticker s-peach">手写 HTML 与 CSS</span>
+        <span class="sticker s-blue">速查表</span>
+        <span class="sticker s-peach">讲座与笔记</span>
       </div>
     </section>
 
@@ -64,78 +64,84 @@
 
       <div class="block-label mono">痛点</div>
       <ul class="pains">
+        <li>用通用 AI 打磨简历：文字可以来回改，投递版的排版却不好控制
+          <ul>
+            <li>生成的版面不合适、细节难调：想把项目经历提到前面，或让一段经历别被拆在两页；继续用对话改，改一处还会带动其他内容的间距和分页</li>
+            <li>导成 PDF 后改起来更麻烦：板块顺序不对或最后多出一页，只能回源文件重排、重新导出</li>
+          </ul>
+        </li>
         <li>校招、网申，招聘方常常只给一页纸</li>
         <li>工作几年想跳槽，经历多了，一页塞不下</li>
         <li>想转行，得把不相干的经历压短，又不想整份重写</li>
         <li>帮朋友改简历，格式一动就散架</li>
-        <li>卡住人的往往不是写，是排：
-          <ul>
-            <li>内容多出三行，就得回头删字号、拖行距、拉页边距</li>
-            <li>好不容易挤进一页，换个模板，半小时又白搭</li>
-          </ul>
-        </li>
       </ul>
 
       <div class="block-label mono">怎么做的</div>
-      <p>CV Me 是浏览器里直接用的简历排版工具。</p>
+      <p>通用 AI 改内容，CV Me 管版面：在熟悉的 AI 里把内容打磨好，按 CV Me 的 Markdown 模板生成，再导入编辑器调板块、看分页、导出 PDF。手里只有旧 PDF 也能直接导入。</p>
       <!-- 效果图 -->
       <div class="shots" aria-label="CV Me 效果图">
+        <figure class="shot">
+          <div class="shot-bar"><i class="sb-dot"></i><i class="sb-dot"></i><i class="sb-dot"></i><span class="mono">CV Me · 导入</span></div>
+          <div class="cv-import">
+            <div class="cv-src">
+              <span class="cv-src-chip"><b>旧简历.pdf</b></span>
+              <span class="cv-src-chip"><b>Markdown</b><em>AI 里按模板写好</em></span>
+            </div>
+            <span class="cv-arr">→</span>
+            <div class="cv-import-out">
+              <div class="cv-blk">教育经历</div>
+              <div class="cv-blk">实习经历</div>
+              <div class="cv-blk">项目经历</div>
+            </div>
+          </div>
+          <figcaption class="shot-cap"><span>旧 PDF 或 AI 写好的 Markdown，直接导入</span><span class="mono">效果示意</span></figcaption>
+        </figure>
         <figure class="shot">
           <div class="shot-bar"><i class="sb-dot"></i><i class="sb-dot"></i><i class="sb-dot"></i><span class="mono">CV Me · 编辑台</span></div>
           <div class="cv-panes">
             <div class="cv-edit">
               <div class="cv-name"><b>陈同学</b><span>求职意向 · 产品</span></div>
-              <i class="tl w90"></i><i class="tl w75"></i>
-              <div class="cv-grp">教育经历</div>
-              <i class="tl w85"></i><i class="tl w65"></i>
-              <div class="cv-grp">实习经历</div>
-              <i class="tl w90"></i><i class="tl w80"></i><i class="tl w55"></i>
+              <div class="cv-blk cv-blk-up">项目经历<em>↑ 提到最前</em></div>
+              <div class="cv-blk">实习经历</div>
+              <div class="cv-blk">教育经历</div>
             </div>
             <div class="cv-page">
               <div class="pg-name">陈同学</div>
               <div class="pg-sub">求职意向 · 产品</div>
               <div class="pg-h"></div>
-              <i class="tl w95"></i><i class="tl w88"></i>
+              <i class="tl w95"></i><i class="tl w85"></i>
               <div class="pg-h"></div>
-              <i class="tl w92"></i><i class="tl w90"></i><i class="tl w70"></i>
+              <i class="tl w90"></i><i class="tl w80"></i>
               <div class="pg-h"></div>
-              <i class="tl w85"></i><i class="tl w78"></i>
+              <i class="tl w84"></i>
+              <div class="pg-fit">1 / 1 页</div>
             </div>
           </div>
-          <figcaption class="shot-cap"><span>左边改内容，右边实时一页 A4</span><span class="mono">效果示意</span></figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-bar"><i class="sb-dot"></i><i class="sb-dot"></i><i class="sb-dot"></i><span class="mono">CV Me · 样式</span></div>
-          <div class="cv-thumbs">
-            <div class="cv-thumb t-time"><span class="tt-line"></span><span class="tt-line"></span><span class="tt-line"></span><em>时间列</em></div>
-            <div class="cv-thumb t-min"><span class="tt-line"></span><span class="tt-line"></span><span class="tt-line"></span><em>简约</em></div>
-            <div class="cv-thumb t-block"><span class="tt-line"></span><span class="tt-line"></span><span class="tt-line"></span><em>色块强调</em></div>
-            <div class="cv-thumb t-num"><span class="tt-line"></span><span class="tt-line"></span><span class="tt-line"></span><em>编号分区</em></div>
-          </div>
-          <figcaption class="shot-cap"><span>十四套里挑四套</span><span class="mono">样式示意</span></figcaption>
+          <figcaption class="shot-cap"><span>板块整块挪，右边实时看分页</span><span class="mono">效果示意</span></figcaption>
         </figure>
         <figure class="shot">
           <div class="shot-bar"><i class="sb-dot"></i><i class="sb-dot"></i><i class="sb-dot"></i><span class="mono">CV Me · 导出</span></div>
           <div class="cv-export">
-            <div class="cv-file"><b>A4 · 1 页</b><span class="pg-fit">刚好一页</span><i class="tl w90"></i><i class="tl w80"></i></div>
+            <div class="cv-file"><b>PDF / Word</b><span class="pg-fit">刚好一页 A4</span><i class="tl w90"></i><i class="tl w75"></i><i class="tl w84"></i></div>
             <div class="cv-hist">
-              <div class="cv-hist-t mono">修改留痕</div>
-              <div class="cv-hline"><i></i><span>14:02 改「实习经历」</span></div>
-              <div class="cv-hline"><i></i><span>13:57 换「色块强调」</span></div>
+              <div class="cv-hist-t mono">历史版本</div>
+              <div class="cv-hline"><i></i><span>14:02 改实习经历</span></div>
+              <div class="cv-hline"><i></i><span>13:57 换色块强调</span></div>
               <div class="cv-hline"><i></i><span>13:50 导入旧简历</span></div>
+              <div class="cv-hint">可对比 · 可回退</div>
             </div>
           </div>
-          <figcaption class="shot-cap"><span>PDF / Word 导出，自动留痕</span><span class="mono">效果示意</span></figcaption>
+          <figcaption class="shot-cap"><span>改前改后能对比、能回退</span><span class="mono">效果示意</span></figcaption>
         </figure>
       </div>
 
       <ul class="facts" style="--hl:var(--yellow)">
-        <li><b>导入</b>　旧简历直接读（PDF、Word、Markdown），也可以从头粘贴文字</li>
-        <li><b>排版</b>　挑一套样式，内容多了自动收紧，刚好排进一页 A4</li>
-        <li><b>样式</b>　十四套：时间列、简约、色块强调、编号分区</li>
-        <li><b>留痕</b>　每次保存自动记一笔，改过什么随时回看</li>
-        <li><b>导出</b>　PDF 与 Word，按当前样式出</li>
-        <li><b>手机</b>　小屏上也能编辑、换样式、导出</li>
+        <li><b>导入</b>　旧 PDF 直接读；在通用 AI 里按模板写好的 Markdown 也能导进来</li>
+        <li><b>排版</b>　十四套样式：时间列、简约、色块强调、编号分区；内容多了自动收紧，刚好一页</li>
+        <li><b>板块与分页</b>　教育、实习、项目整块挪；A4 预览看有没有被拆到下一页</li>
+        <li><b>一键一页</b>　想投一页简历，一键排到一页再导</li>
+        <li><b>历史版本</b>　改前改后能对比，改坏了能回退</li>
+        <li><b>导出</b>　PDF 与 Word；手机小屏也能编辑导出</li>
       </ul>
 
       <table class="spec">
@@ -164,12 +170,8 @@
         <li>考证复习，想把一本笔记压成几张纸</li>
         <li>做项目时顺手的命令和配置，想压成一页贴在桌边</li>
         <li>开会或汇报前，想把长笔记缩成一页带进去</li>
-        <li>笔记都在 Obsidian 里，真要翻的时候：
-          <ul>
-            <li>一篇篇点开太慢</li>
-            <li>手抄来不及</li>
-          </ul>
-        </li>
+        <li>笔记都在 Obsidian 里，真要翻的时候一篇篇点开太慢</li>
+        <li>手抄又来不及</li>
       </ul>
 
       <div class="block-label mono">怎么做的</div>
@@ -243,13 +245,16 @@
         <figure class="shot">
           <div class="shot-bar"><i class="sb-dot"></i><i class="sb-dot"></i><i class="sb-dot"></i><span class="mono">长笔记 → 速查表</span></div>
           <div class="cs-ba">
-            <div class="cs-ba-in">
-              <div class="cs-doc-line w90"></div><div class="cs-doc-line w80"></div><div class="cs-doc-line w85"></div>
-              <div class="cs-doc-line w70"></div><div class="cs-doc-line w90"></div><div class="cs-doc-line w75"></div>
-              <div class="cs-doc-line w60"></div>
+            <div class="cs-ba-col">
+              <span class="cs-ba-lab">一篇长笔记</span>
+              <div class="cs-ba-in">
+                <div class="cs-doc-line w90"></div><div class="cs-doc-line w80"></div><div class="cs-doc-line w85"></div>
+                <div class="cs-doc-line w70"></div><div class="cs-doc-line w90"></div><div class="cs-doc-line w60"></div>
+              </div>
             </div>
             <span class="cs-arrow">→</span>
-            <div class="cs-ba-out">
+            <div class="cs-ba-col">
+              <span class="cs-ba-lab">一张两栏 A4</span>
               <div class="cs-mini"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
             </div>
           </div>
