@@ -308,6 +308,51 @@ section[id]{ scroll-margin-top: 20px; }
 }
 .facts b{ font-weight: 700; }
 
+/* ---------- 痛点 / 怎么做的 ---------- */
+
+.block-label{
+  display: inline-block;
+  margin: 12px 0 4px;
+  padding: 0 6px;
+  font-size: 10.5px; line-height: 1.8;
+  color: var(--ink-2);
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  letter-spacing: 0.06em;
+}
+.pains{
+  list-style: none;
+  margin: 2px 0 4px; padding: 0;
+  max-width: 46em;
+}
+.pains > li{
+  position: relative;
+  padding-left: 14px;
+  font-size: 12.5px; line-height: 1.8;
+}
+.pains > li::before{
+  content: "";
+  position: absolute; left: 0; top: 0.66em;
+  width: 5px; height: 5px; border-radius: 50%;
+  background: var(--ink-3);
+}
+.pains li ul{
+  list-style: none;
+  margin: 2px 0 0; padding: 0 0 0 12px;
+}
+.pains li ul li{
+  position: relative;
+  padding-left: 13px;
+  font-size: 12px; color: var(--ink-2); line-height: 1.8;
+}
+.pains li ul li::before{
+  content: "";
+  position: absolute; left: 0; top: 0.72em;
+  width: 4px; height: 4px; border-radius: 50%;
+  background: var(--line);
+}
+
 /* ---------- 规格表 ---------- */
 
 .spec{
