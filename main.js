@@ -3,22 +3,24 @@
 (function () {
   'use strict';
 
-  /* ---------- 访问统计（GoatCounter）
-     在下面填上站点代码才生效；留空 = 不加载脚本、不发送任何数据 ---------- */
+  /* ---------- 访问统计（Umami Cloud）
+     填上 Website ID 才生效；留空 = 不加载脚本、不发送任何数据 ---------- */
 
-  var GC_SITE = '';   // 例：'leixiaogo'（对应 https://leixiaogo.goatcounter.com）
+  var UMAMI_ID = '';   // cloud.umami.is 里该网站的 Website ID（一串 UUID）
 
-  function track(path, title) {
-    if (!window.goatcounter || !window.goatcounter.count) return;
-    window.goatcounter.count({ path: path, title: title || path, event: true });
+  function track(name) {
+    if (window.umami && typeof window.umami.track === 'function') {
+      window.umami.track(name);
+    }
   }
 
-  if (GC_SITE && location.protocol !== 'file:') {
-    var gcScript = document.createElement('script');
-    gcScript.async = true;
-    gcScript.src = 'https://gc.zgo.at/count.js';
-    gcScript.setAttribute('data-goatcounter', 'https://' + GC_SITE + '.goatcounter.com/count');
-    document.head.appendChild(gcScript);
+  if (UMAMI_ID && location.protocol !== 'file:') {
+    var umScript = document.createElement('script');
+    umScript.async = true;
+    umScript.defer = true;
+    umScript.src = 'https://cloud.umami.is/script.js';
+    umScript.setAttribute('data-website-id', UMAMI_ID);
+    document.head.appendChild(umScript);
   }
 
   /* ---------- 目录高亮 ---------- */
@@ -30,7 +32,7 @@
 
   links.forEach(function (a) {
     a.addEventListener('click', function () {
-      track('nav/' + a.getAttribute('data-for'), '导航 ' + a.textContent.trim());
+      track('nav/' + a.getAttribute('data-for'));
     });
   });
 
@@ -78,7 +80,7 @@
       box.style.setProperty('--hl-soft', mixWithWhite(c, 0.52));
       sws.forEach(function (b) { b.classList.toggle('is-on', b === btn); });
       if (nameEl) nameEl.textContent = btn.getAttribute('data-name');
-      track('swatch/' + btn.getAttribute('data-name'), '主题试看色块');
+      track('swatch/' + btn.getAttribute('data-name'));
     });
   });
 
@@ -86,6 +88,6 @@
 
   Array.prototype.slice.call(document.querySelectorAll('a[href*="braveguyisme.github.io/CV-Me"]'))
     .forEach(function (a) {
-      a.addEventListener('click', function () { track('click/cvme', '打开 CV Me'); });
+      a.addEventListener('click', function () { track('click/cvme'); });
     });
 })();
