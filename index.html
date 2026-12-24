@@ -6,6 +6,14 @@
 <title>雷小go的工作间</title>
 <meta name="description" content="雷小go 的工作间：CV Me 简历排版工具、已上架 Obsidian 社区的 Cheat Sheet Export 插件。">
 <meta name="theme-color" content="#FBFBF6">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="雷小go的工作间">
+<meta property="og:title" content="雷小go的工作间">
+<meta property="og:description" content="CV Me 简历排版工具、已上架 Obsidian 社区的 Cheat Sheet Export 插件，还有讲座与笔记。">
+<meta property="og:url" content="https://braveguyisme.github.io/">
+<meta property="og:image" content="https://braveguyisme.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
@@ -78,77 +86,28 @@
 
       <div class="block-label mono">怎么做的</div>
       <p>通用 AI 改内容，CV Me 管版面：在熟悉的 AI 里把内容打磨好，按 CV Me 的 Markdown 模板生成，再导入编辑器调板块、看分页、导出 PDF。手里只有旧 PDF 也能直接导入。</p>
-      <!-- 效果图 -->
-      <div class="shots" aria-label="CV Me 效果图">
+      <!-- 真实截图 -->
+      <div class="shots" aria-label="CV Me 截图">
         <figure class="shot">
-          <div class="shot-bar"><i class="sb-dot"></i><i class="sb-dot"></i><i class="sb-dot"></i><span class="mono">CV Me · 导入</span></div>
-          <div class="cv-import">
-            <div class="cv-src">
-              <span class="cv-src-chip"><b>旧简历.pdf</b></span>
-              <span class="cv-src-chip"><b>Markdown</b><em>AI 里按模板写好</em></span>
-            </div>
-            <span class="cv-arr">→</span>
-            <div class="cv-import-out">
-              <div class="cv-blk">教育经历</div>
-              <div class="cv-blk">实习经历</div>
-              <div class="cv-blk">项目经历</div>
-            </div>
-          </div>
-          <figcaption class="shot-cap"><span>旧 PDF 或 AI 写好的 Markdown，直接导入</span><span class="mono">效果示意</span></figcaption>
+          <img src="img/cvme-editor.jpg" width="1280" height="800" loading="lazy" alt="CV Me 编辑台：左边改内容，右边实时 A4 预览">
+          <figcaption class="shot-cap"><span>编辑台：左边改内容，右边实时一页 A4</span><span class="mono">真实截图</span></figcaption>
         </figure>
         <figure class="shot">
-          <div class="shot-bar"><i class="sb-dot"></i><i class="sb-dot"></i><i class="sb-dot"></i><span class="mono">CV Me · 编辑台</span></div>
-          <div class="cv-panes">
-            <div class="cv-edit">
-              <div class="cv-name"><b>陈同学</b><span>求职意向 · 产品</span></div>
-              <div class="cv-blk cv-blk-up">项目经历<em>↑ 提到最前</em></div>
-              <div class="cv-blk">实习经历</div>
-              <div class="cv-blk">教育经历</div>
-            </div>
-            <div class="cv-page">
-              <div class="pg-name">陈同学</div>
-              <div class="pg-sub">求职意向 · 产品</div>
-              <div class="pg-h"></div>
-              <i class="tl w95"></i><i class="tl w85"></i>
-              <div class="pg-h"></div>
-              <i class="tl w90"></i><i class="tl w80"></i>
-              <div class="pg-h"></div>
-              <i class="tl w84"></i>
-              <div class="pg-fit">1 / 1 页</div>
-            </div>
-          </div>
-          <figcaption class="shot-cap"><span>板块整块挪，右边实时看分页</span><span class="mono">效果示意</span></figcaption>
+          <img src="img/cvme-style.jpg" width="1280" height="800" loading="lazy" alt="CV Me 样式页：样式库、主题色、板块都能调">
+          <figcaption class="shot-cap"><span>样式页：样式库、主题色、板块都能调</span><span class="mono">真实截图</span></figcaption>
         </figure>
         <figure class="shot">
-          <div class="shot-bar"><i class="sb-dot"></i><i class="sb-dot"></i><i class="sb-dot"></i><span class="mono">CV Me · 导出</span></div>
-          <div class="cv-export">
-            <div class="cv-file"><b>PDF / Word</b><span class="pg-fit">刚好一页 A4</span><i class="tl w90"></i><i class="tl w75"></i><i class="tl w84"></i></div>
-            <div class="cv-hist">
-              <div class="cv-hist-t mono">历史版本</div>
-              <div class="cv-hline"><i></i><span>14:02 改实习经历</span></div>
-              <div class="cv-hline"><i></i><span>13:57 换色块强调</span></div>
-              <div class="cv-hline"><i></i><span>13:50 导入旧简历</span></div>
-              <div class="cv-hint">可对比 · 可回退</div>
-            </div>
-          </div>
-          <figcaption class="shot-cap"><span>改前改后能对比、能回退</span><span class="mono">效果示意</span></figcaption>
+          <img src="img/cvme-export.jpg" width="1280" height="800" loading="lazy" alt="CV Me 导出菜单：PDF、Word、纯文本、Markdown">
+          <figcaption class="shot-cap"><span>导出：PDF、Word 和纯文本，一键导出</span><span class="mono">真实截图</span></figcaption>
         </figure>
       </div>
-
-      <ul class="facts" style="--hl:var(--yellow)">
-        <li><b>导入</b>　旧 PDF 直接读；在通用 AI 里按模板写好的 Markdown 也能导进来</li>
-        <li><b>排版</b>　十四套样式：时间列、简约、色块强调、编号分区；内容多了自动收紧，刚好一页</li>
-        <li><b>板块与分页</b>　教育、实习、项目整块挪；A4 预览看有没有被拆到下一页</li>
-        <li><b>一键一页</b>　想投一页简历，一键排到一页再导</li>
-        <li><b>历史版本</b>　改前改后能对比，改坏了能回退</li>
-        <li><b>导出</b>　PDF 与 Word；手机小屏也能编辑导出</li>
-      </ul>
 
       <table class="spec">
         <tr><td>类型</td><td>纯前端网页应用</td></tr>
         <tr><td>状态</td><td><span class="chip s-mint">已上线</span></td></tr>
         <tr><td>数据</td><td>只保存在本机浏览器</td></tr>
         <tr><td>地址</td><td><a class="lnk" href="https://braveguyisme.github.io/CV-Me/" target="_blank" rel="noopener">braveguyisme.github.io/CV-Me</a></td></tr>
+        <tr><td>源码</td><td><a class="lnk" href="https://github.com/braveguyisme/CV-Me" target="_blank" rel="noopener">github.com/braveguyisme/CV-Me</a></td></tr>
       </table>
 
       <a class="btn" href="https://braveguyisme.github.io/CV-Me/" target="_blank" rel="noopener">打开 CV Me</a>
@@ -209,56 +168,15 @@
         </div>
       </div>
 
-      <!-- 效果图 -->
-      <div class="shots" aria-label="Cheat Sheet Export 效果图">
+      <!-- 真实截图 -->
+      <div class="shots shots--2" aria-label="Cheat Sheet Export 截图">
         <figure class="shot">
-          <div class="shot-bar"><i class="sb-dot"></i><i class="sb-dot"></i><i class="sb-dot"></i><span class="mono">预览窗口</span></div>
-          <div class="cs-win">
-            <div class="cs-tools"><span>主题</span><b>素白</b><span>栏数</span><b>2 栏</b><span>字号</span><b>8 pt</b><span class="cs-export">导出 PDF</span></div>
-            <div class="cs-page">
-              <div class="cs-col">
-                <div class="cs-h1">Git 速查表</div>
-                <div class="cs-h2">基础操作</div>
-                <i class="tl w90"></i><i class="tl w80"></i><i class="tl w85"></i>
-                <div class="cs-h2">分支</div>
-                <i class="tl w88"></i><i class="tl w70"></i>
-              </div>
-              <div class="cs-col">
-                <div class="cs-h2">撤销回退</div>
-                <i class="tl w90"></i><i class="tl w82"></i>
-                <div class="cs-h3">stash 小抄</div>
-                <i class="tl w86"></i><i class="tl w60"></i>
-              </div>
-            </div>
-          </div>
-          <figcaption class="shot-cap"><span>预览窗里调好，一键导出</span><span class="mono">效果示意</span></figcaption>
+          <img src="img/cse-page.jpg" width="1241" height="1754" loading="lazy" alt="Cheat Sheet Export 导出的两栏 A4 速查表整页">
+          <figcaption class="shot-cap"><span>导出的整页：两栏 A4（《行政法原理》）</span><span class="mono">真实导出</span></figcaption>
         </figure>
         <figure class="shot">
-          <div class="shot-bar"><i class="sb-dot"></i><i class="sb-dot"></i><i class="sb-dot"></i><span class="mono">三套配色</span></div>
-          <div class="cs-pal">
-            <div class="cs-pal-row"><span class="cs-pal-name">明亮</span><span class="cs-chip" style="--c:#FFE066">H1</span><span class="cs-chip" style="--c:#FFF0B0">H2</span><span class="cs-chip" style="--c:#FFF7D6">H3</span><i class="cs-sw" style="background:#FFE066"></i><i class="cs-sw" style="background:#FFA8A8"></i><i class="cs-sw" style="background:#74C0FC"></i><i class="cs-sw" style="background:#8CE99A"></i></div>
-            <div class="cs-pal-row"><span class="cs-pal-name">马卡龙</span><span class="cs-chip" style="--c:#FFE9A8">H1</span><span class="cs-chip" style="--c:#FFF2CF">H2</span><span class="cs-chip" style="--c:#FFF8E6">H3</span><i class="cs-sw" style="background:#FFE9A8"></i><i class="cs-sw" style="background:#FFD1DC"></i><i class="cs-sw" style="background:#CFE1F5"></i><i class="cs-sw" style="background:#C5EFD8"></i></div>
-            <div class="cs-pal-row"><span class="cs-pal-name">莫兰迪</span><span class="cs-chip" style="--c:#D8C3B8">H1</span><span class="cs-chip" style="--c:#E8DAD2">H2</span><span class="cs-chip" style="--c:#F2EAE5">H3</span><i class="cs-sw" style="background:#D8C3B8"></i><i class="cs-sw" style="background:#D6BFC4"></i><i class="cs-sw" style="background:#BFD0D8"></i><i class="cs-sw" style="background:#C8CFB4"></i></div>
-          </div>
-          <figcaption class="shot-cap"><span>标题按级分色，三套配色随便换</span><span class="mono">效果示意</span></figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-bar"><i class="sb-dot"></i><i class="sb-dot"></i><i class="sb-dot"></i><span class="mono">长笔记 → 速查表</span></div>
-          <div class="cs-ba">
-            <div class="cs-ba-col">
-              <span class="cs-ba-lab">一篇长笔记</span>
-              <div class="cs-ba-in">
-                <div class="cs-doc-line w90"></div><div class="cs-doc-line w80"></div><div class="cs-doc-line w85"></div>
-                <div class="cs-doc-line w70"></div><div class="cs-doc-line w90"></div><div class="cs-doc-line w60"></div>
-              </div>
-            </div>
-            <span class="cs-arrow">→</span>
-            <div class="cs-ba-col">
-              <span class="cs-ba-lab">一张两栏 A4</span>
-              <div class="cs-mini"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            </div>
-          </div>
-          <figcaption class="shot-cap"><span>长笔记一键排成两栏 A4</span><span class="mono">效果示意</span></figcaption>
+          <img src="img/cse-highlight.jpg" width="626" height="292" loading="lazy" alt="导出的标题高亮特写">
+          <figcaption class="shot-cap"><span>标题按级色块高亮，扫一眼就能定位</span><span class="mono">真实导出</span></figcaption>
         </figure>
       </div>
 
@@ -315,9 +233,7 @@
         <tr><td>关注</td><td>C 端产品 · AI 应用</td></tr>
         <tr><td>在做</td><td>手边的小工具</td></tr>
       </table>
-      <!-- 想加联系方式时，把下面这行去掉注释并填上内容：
-      <p class="contact">联系：<a class="lnk" href="mailto:you@example.com">you@example.com</a></p>
-      -->
+      <p class="contact">联系：<a class="lnk" href="mailto:danwong2026@163.com">danwong2026@163.com</a></p>
     </section>
 
     <footer class="foot">
