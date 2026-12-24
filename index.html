@@ -94,17 +94,29 @@
       <h2 class="h2"><mark class="hl" style="--hl:var(--yellow)">CV Me 简历排版工具</mark></h2>
       <p class="dek">简历排版，一页搞定。</p>
 
-      <p>网申和校招的简历，招聘方常常只给一页纸的机会。可写简历最花时间的往往不是写，是排：内容放不下，就在 Word 里删字号、拉行距，折腾半小时还是多出三行；换一套模板，排版又得从头再来。</p>
-      <p>CV Me 就是从这个麻烦里来的：把旧简历导进来（PDF、Word、Markdown 都能读），或者从头粘贴一段文字，挑一套样式，剩下的交给它——内容会自动收紧排进一页 A4，再导出成 PDF 或 Word。</p>
-      <p>从第一版到上线改了很多轮：样式从七十多套精简到十四套，主题色换成浅绿；删掉的比留下的多。</p>
+      <div class="block-label mono">痛点</div>
+      <ul class="pains">
+        <li>校招、网申，招聘方常常只给一页纸</li>
+        <li>工作几年想跳槽，经历多了，一页塞不下</li>
+        <li>想转行，得把不相干的经历压短，又不想整份重写</li>
+        <li>帮朋友改简历，格式一动就散架</li>
+        <li>卡住人的往往不是写，是排：
+          <ul>
+            <li>内容多出三行，就得回头删字号、拖行距、拉页边距</li>
+            <li>好不容易挤进一页，换个模板，半小时又白搭</li>
+          </ul>
+        </li>
+      </ul>
 
+      <div class="block-label mono">怎么做的</div>
+      <p>CV Me 是浏览器里直接用的简历排版工具。</p>
       <ul class="facts" style="--hl:var(--yellow)">
-        <li><b>一页适配</b>　内容多了自动收紧，刚好排进一页纸</li>
-        <li><b>十四套样式</b>　时间列、简约、色块强调、编号分区</li>
-        <li><b>旧简历导入</b>　PDF、Word、Markdown，先核对再排</li>
-        <li><b>修改留痕</b>　每次保存自动记一笔，随时回看</li>
-        <li><b>两种导出</b>　PDF 与 Word，按当前样式导出</li>
-        <li><b>手机可用</b>　小屏上也能编辑、换样式、导出</li>
+        <li><b>导入</b>　旧简历直接读（PDF、Word、Markdown），也可以从头粘贴文字</li>
+        <li><b>排版</b>　挑一套样式，内容多了自动收紧，刚好排进一页 A4</li>
+        <li><b>样式</b>　十四套：时间列、简约、色块强调、编号分区</li>
+        <li><b>留痕</b>　每次保存自动记一笔，改过什么随时回看</li>
+        <li><b>导出</b>　PDF 与 Word，按当前样式出</li>
+        <li><b>手机</b>　小屏上也能编辑、换样式、导出</li>
       </ul>
 
       <table class="spec">
@@ -127,9 +139,32 @@
       <h2 class="h2"><mark class="hl" style="--hl:var(--mint)">Cheat Sheet Export</mark></h2>
       <p class="dek">把一篇笔记，排成一张两栏的 A4 速查表。</p>
 
-      <p>开卷考试只让带一张 A4，面试前想一页看完八股，复习周想把一本笔记压成几张纸。笔记都在 Obsidian 里，可真到要翻的时候，一篇篇点开太慢，手抄又来不及。</p>
-      <p>Cheat Sheet Export 就是为这种时刻做的：在笔记里点一下，正文原样排成两栏、多页的 A4 PDF，打印出来就是一张速查表。字号用滑杆或 ⌘+滚轮在 6 到 12pt 之间调，默认 8pt，页脚只留页码「n / N」。</p>
-      <p>第一版完成之后还在继续加功能——H1、H2 的标题默认用马卡龙色块高亮，考场上扫一眼就能找到；行距、页边距、顶部标题也都能拖。下面就是它的主题试看，点一下色块试试。</p>
+      <div class="block-label mono">痛点</div>
+      <ul class="pains">
+        <li>开卷考试，只让带一张 A4</li>
+        <li>面试前一晚，想把八股一页过完</li>
+        <li>考证复习，想把一本笔记压成几张纸</li>
+        <li>做项目时顺手的命令和配置，想压成一页贴在桌边</li>
+        <li>开会或汇报前，想把长笔记缩成一页带进去</li>
+        <li>笔记都在 Obsidian 里，真要翻的时候：
+          <ul>
+            <li>一篇篇点开太慢</li>
+            <li>手抄来不及</li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="block-label mono">怎么做的</div>
+      <p>Cheat Sheet Export 是给 Obsidian 做的插件：在笔记里点一下，正文原样排成两栏、多页的 A4 PDF。</p>
+      <ul class="facts" style="--hl:var(--mint)">
+        <li><b>字号</b>　滑杆或 ⌘+滚轮，6 到 12pt，默认 8pt</li>
+        <li><b>页码</b>　页脚只留「n / N」</li>
+        <li><b>标题高亮</b>　H1、H2 默认马卡龙色块，扫一眼就能定位；样式可换文字变色、下划线、左侧色条</li>
+        <li><b>行距、页边距</b>　1.2 到 2.0、4 到 20mm，拖动即时生效</li>
+        <li><b>顶部标题</b>　可选填</li>
+        <li><b>原文不变</b>　只换版式，不动文字</li>
+      </ul>
+      <p>下面几个色块就是它的主题试看，点一下看效果。</p>
 
       <!-- 交互：主题色试看 -->
       <div class="trial" id="trialBox">
@@ -154,15 +189,6 @@
         </div>
       </div>
 
-      <ul class="facts" style="--hl:var(--mint)">
-        <li><b>两栏 A4</b>　长笔记自动分栏，多页续排</li>
-        <li><b>字号可调</b>　6 到 12pt，默认 8pt</li>
-        <li><b>标题高亮</b>　H1、H2 默认色块高亮，级别与样式可选</li>
-        <li><b>行距页边距</b>　1.2–2.0 与 4–20mm，拖一下即时生效</li>
-        <li><b>页码</b>　页脚只留「n / N」</li>
-        <li><b>原文不变</b>　只换版式，不动文字</li>
-      </ul>
-
       <table class="spec">
         <tr><td>类型</td><td>Obsidian 桌面插件</td></tr>
         <tr><td>状态</td><td><span class="chip s-yellow">第一版完成，持续更新</span></td></tr>
@@ -179,7 +205,7 @@
         <span class="kicker mono">笔记 / 讲座与笔记</span>
       </div>
       <h2 class="h2"><mark class="hl" style="--hl:var(--purple)">讲座与笔记</mark></h2>
-      <p>这一块先留着：之后放 PKU 的历史讲座，和别处攒下来的知识输入——书、播客、随手记的几笔。一条一张小卡，扫一眼就能翻到。</p>
+      <p>这一块先留着：之后放 PKU 的历史讲座，和别处攒下来的知识输入：书、播客、随手记的几笔。一条一张小卡，扫一眼就能翻到。</p>
 
       <div class="note-grid">
         <div class="note-card nc-yellow">
