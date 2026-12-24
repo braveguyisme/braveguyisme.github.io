@@ -44,6 +44,7 @@
     for (var i = 0; i < sections.length; i++) {
       if (sections[i] && sections[i].offsetTop <= probe) cur = ids[i];
     }
+    if (y < 60) cur = ids[0];
     links.forEach(function (a) {
       a.classList.toggle('is-active', a.getAttribute('data-for') === cur);
     });
