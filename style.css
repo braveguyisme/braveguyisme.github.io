@@ -75,10 +75,20 @@ section[id]{ scroll-margin-top: 20px; }
   position: sticky; top: 0;
   min-width: 0;
   height: 100vh;
+  overflow-y: auto;
   display: flex; flex-direction: column;
   padding: 26px 18px 22px 22px;
   border-right: 1px dashed var(--line);
   gap: 16px;
+}
+
+/* 窗口矮的时候，侧栏收紧一点，便签不被挤出去 */
+@media (max-height: 560px){
+  .side{ padding-top: 14px; padding-bottom: 12px; gap: 8px; }
+  .side-nav a{ padding: 3px 8px; }
+  .side-group{ margin: 6px 0 2px; }
+  .side-note{ padding: 8px 10px; font-size: 11px; }
+  .brand-mark{ width: 26px; height: 26px; font-size: 11px; }
 }
 
 .brand{
