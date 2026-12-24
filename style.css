@@ -8,10 +8,10 @@
   --ink:        #1F1F1B;
   --ink-2:      #6A6A60;
   --ink-3:      #9A988C;
-  --paper:      #FBFBF6;
-  --paper-2:    #F4F3EB;
-  --line:       #E7E4D6;
-  --line-2:     #EFEDE2;
+  --paper:      #FCFCFA;
+  --paper-2:    #F2F1EC;
+  --line:       #E6E4DB;
+  --line-2:     #F0EFE9;
 
   /* 马卡龙色（来自 Cheat Sheet 插件的主题） */
   --yellow:     #F8E392;
@@ -118,20 +118,20 @@ section[id]{ scroll-margin-top: 20px; }
   background: var(--c, var(--line));
 }
 .side-nav a:hover{ background: var(--paper-2); color: var(--ink); }
-.side-nav a.is-active{ background: var(--yellow); color: var(--ink); font-weight: 700; }
+.side-nav a.is-active{ background: var(--paper-2); color: var(--ink); font-weight: 700; box-shadow: inset 2px 0 0 var(--ink); }
 
 .side-note{
   margin-top: auto;
-  background: var(--yellow-soft);
-  border: 1px solid #EEDFA4;
+  background: #fff;
+  border: 1px solid var(--line);
   border-radius: 8px;
   padding: 10px 11px;
-  font-size: 11.5px; line-height: 1.65; color: #55503A;
+  font-size: 11.5px; line-height: 1.65; color: var(--ink-2);
   transform: rotate(-1.2deg);
 }
 .side-note b{
   display: block; font-family: var(--mono);
-  font-size: 10.5px; color: #857B4A; margin-bottom: 2px; letter-spacing: 0.06em;
+  font-size: 10.5px; color: var(--ink-3); margin-bottom: 2px; letter-spacing: 0.06em;
 }
 
 /* ---------- 右侧正文 ---------- */
@@ -140,8 +140,8 @@ section[id]{ scroll-margin-top: 20px; }
   min-width: 0;
   padding: 30px 56px 48px;
   background-color: var(--paper);
-  background-image: radial-gradient(circle, #EAE7D8 1px, transparent 1.3px);
-  background-size: 22px 22px;
+  background-image: radial-gradient(circle, #EEEDE6 1px, transparent 1.3px);
+  background-size: 26px 26px;
 }
 .main > *{ max-width: 960px; }
 
@@ -227,7 +227,7 @@ section[id]{ scroll-margin-top: 20px; }
   padding-top: 26px;
   border-top: 1px dashed var(--line);
 }
-.sec p{ margin: 0 0 9px; max-width: 58em; text-align: justify; }
+.sec p{ margin: 0 0 9px; max-width: 50em; }
 
 .sec-top{
   display: flex; align-items: center; gap: 10px;
@@ -382,7 +382,7 @@ section[id]{ scroll-margin-top: 20px; }
 .pains{
   list-style: none;
   margin: 2px 0 4px; padding: 0;
-  max-width: 58em;
+  max-width: 50em;
 }
 .pains > li{
   position: relative;
